@@ -1,0 +1,2 @@
+-- link-lab — minimal Lua helper module
+-- Author: @aetherrealmxo
